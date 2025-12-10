@@ -50,8 +50,8 @@ Persona Pulse – Madison Agent Summary
 
 Suggested Direction:
 - Here is where the real Madison agent response will appear.
-- Right now this is a placeholder so you can test the UI.
-- The original prompt we received was:
+- placeholder.
+- The original prompt was:
   "{prompt}"
 """
     return demo_answer.strip()
